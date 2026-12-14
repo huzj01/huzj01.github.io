@@ -33,9 +33,9 @@ h2:before { content:""; width:4px; height:22px; border-radius:2px; background:#2
 time { margin-right:30px; font-weight:600 }
 .education strong,.education span { margin:0 12px }
 .education span { color:#54657c }
-.topics { display:grid; grid-template-columns:27% 33% 40%; padding:6px 0 10px }
+.topics { display:grid; grid-template-columns:34% 39% 27%; row-gap:28px; padding:6px 0 10px }
 .topics>div { gap:16px; padding-left:10px }
-.topics>div+div { border-left:1px solid #dfe6ef; padding-left:32px }
+.topics>div:not(:nth-child(3n+1)) { border-left:1px solid #dfe6ef; padding-left:32px }
 h3 { font-size:18px; line-height:1.55 }
 small,footer { color:#64758c; font-weight:400 }
 small { display:block; font-size:13px; margin-top:4px }
@@ -59,7 +59,7 @@ footer a { flex:none }
 @media(max-width:950px) {
   header .wrap { flex-direction:column; align-items:start; gap:10px; padding:16px 0 }
   nav { flex-wrap:wrap; gap:6px 18px; font-size:14px }
-  .topics>div+div { padding-left:14px }
+  .topics>div:not(:nth-child(3n+1)) { padding-left:14px }
   .topics>div { gap:10px; padding:0 }
   .education { gap:24px }
 }
@@ -76,7 +76,7 @@ footer a { flex:none }
   time { margin-right:14px }
   .education strong,.education span { margin:0 4px }
   .topics { grid-template-columns:1fr; gap:22px }
-  .topics>div,.topics>div+div { border:0; padding:0; gap:18px }
+  .topics>div,.topics>div:not(:nth-child(3n+1)) { border:0; padding:0; gap:18px }
   footer { font-size:12px }
 }
 @media(max-width:360px) { .arm { display:none } }
