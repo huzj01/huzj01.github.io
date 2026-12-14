@@ -23,8 +23,8 @@ h1 { font-size:36px; line-height:1.4; letter-spacing:1px }
 .identity span,.school span { margin:0 10px }
 .school { font-size:18px; font-weight:600; margin-bottom:8px }
 .school span { color:#9bb5d5 }
-.links { margin-top:20px; gap:24px; font-size:15px }
-.links span { gap:8px; color:#566980 }
+.links { margin-top:20px }
+.links a { gap:8px; padding:7px 12px; border-radius:6px; background:#edf5ff; color:#154fa6; font-weight:600; overflow-wrap:anywhere }
 .links svg { width:19px }
 h2 { font-size:23px; line-height:1.4; margin-bottom:22px; display:flex; align-items:center; gap:12px }
 h2:before { content:""; width:4px; height:22px; border-radius:2px; background:#2469d0 }
@@ -52,8 +52,8 @@ li+li { margin-top:6px }
 .papers li { position:relative; counter-increment:paper; overflow-wrap:anywhere }
 .papers li::before { content:"[" counter(paper) "]"; position:absolute; right:calc(100% + .75em); color:#195fc2; line-height:1.65; font-variant-numeric:tabular-nums }
 .papers li+li { margin-top:14px; border-top:1px solid #e2e9f1; padding-top:14px }
-.papers h3 { font-size:1em; font-weight:600; line-height:1.65 }
-.papers p { margin-top:4px; font-size:15px }
+.papers h3 { font-size:1em; font-weight:400; line-height:1.65 }
+.papers p { margin-top:4px; font-size:15px; line-height:1.6; color:#506078 }
 article img,video { display:block; max-width:100%; max-height:480px; margin:16px auto 0 }
 footer { padding:28px 0; font-size:14px }
 footer a { flex:none }
