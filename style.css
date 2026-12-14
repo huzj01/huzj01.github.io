@@ -34,7 +34,8 @@ time { margin-right:30px; font-weight:600 }
 .education strong,.education span { margin:0 12px }
 .education span { color:#54657c }
 .topics { display:grid; grid-template-columns:34% 39% 27%; row-gap:28px; padding:6px 0 10px }
-.topics>div { gap:16px; padding-left:10px }
+.topics>div { align-items:flex-start; gap:16px; padding-left:10px }
+.topics svg { margin-top:8px }
 .topics>div:not(:nth-child(3n+1)) { border-left:1px solid #dfe6ef; padding-left:32px }
 h3 { font-size:18px; line-height:1.55 }
 small,footer { color:#64758c; font-weight:400 }
