@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 340" fill="none">
+<defs>
+  <linearGradient id="shell" x2=".35" y2="1">
+    <stop stop-color="#fff"/><stop offset=".65" stop-color="#eef6ff"/><stop offset="1" stop-color="#bfd9ff"/>
+  </linearGradient>
+  <linearGradient id="glass" x2="1" y2="1">
+    <stop stop-color="#316bd0"/><stop offset="1" stop-color="#0c2858"/>
+  </linearGradient>
+  <g id="side">
+    <rect x="128" y="87" width="24" height="46" rx="11" fill="#5999ee"/>
+    <circle cx="149" cy="191" r="16" fill="#558ee2"/>
+    <path d="M151 198q-3-21-25-13-17 9-20 45l28 5Z" fill="url(#shell)"/>
+    <path d="M111 231l19 3-2 12-20-3Z" fill="#427ed5"/>
+    <rect x="100" y="241" width="31" height="25" rx="12" fill="url(#shell)" transform="rotate(12 115 253)"/>
+    <rect x="171" y="242" width="33" height="47" rx="10" fill="#4789e7"/>
+    <rect x="166" y="263" width="43" height="32" rx="10" fill="url(#shell)"/>
+    <path d="M153 304q1-21 26-21h15q16 0 16 20v5h-57Z" fill="url(#shell)"/>
+    <path d="M154 304h55" stroke="#588fe0"/>
+  </g>
+</defs>
+<circle cx="215" cy="172" r="142" fill="#f3f8ff"/>
+<g stroke="#95bff6" stroke-width="1.3">
+  <circle cx="215" cy="172" r="161" stroke-dasharray="4 7"/>
+  <path d="M75 90h14m-7-7v14m258 138h16m-8-8v16M40 191h10m-5-5v10M333 67h16m-8-8v16"/>
+  <ellipse cx="215" cy="307" rx="111" ry="18" stroke-dasharray="5 6"/>
+</g>
+<ellipse cx="215" cy="307" rx="82" ry="9" fill="#cfE4ff"/>
+<g stroke="#215bb2" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+  <use href="#side"/><use href="#side" transform="translate(430) scale(-1 1)"/>
+  <rect x="187" y="143" width="56" height="38" rx="9" fill="url(#glass)"/>
+  <path d="M155 191q-2-23 23-23h74q25 0 23 23l-10 43q-4 20-25 20h-50q-21 0-25-20Z" fill="url(#shell)"/>
+  <path d="M171 225q44 14 88 0" stroke="#91b8ed"/>
+  <circle cx="215" cy="201" r="16" fill="#407edb"/>
+  <circle cx="215" cy="201" r="9" fill="#a7f2ff"/>
+  <path d="M215 58V35" stroke-width="5"/>
+  <circle cx="215" cy="30" r="9" fill="#64adff"/>
+  <rect x="139" y="51" width="152" height="106" rx="43" fill="url(#shell)"/>
+  <rect x="151" y="68" width="128" height="74" rx="32" fill="url(#glass)"/>
+  <path d="M164 96q4-17 23-17h20" stroke="#5188da" stroke-width="4"/>
+  <path d="M188 97v14m54-14v14" stroke="#9ef5ff" stroke-width="11"/>
+  <path d="M205 120q10 9 20 0" stroke="#9ef5ff" stroke-width="3"/>
+</g>
+</svg>
